@@ -1,0 +1,4 @@
+Model,Best Params,Val (CV) Acc,Test Accuracy,Precision,Recall,F1 Score
+Logistic Regression,"{'C': 10, 'penalty': 'l2', 'solver': 'lbfgs'}",0.7933,0.8033,0.8571,0.75,0.8
+Decision Tree,"{'criterion': 'gini', 'max_depth': 3}",0.7768,0.8361,0.8929,0.7812,0.8333
+AdaBoost,"{'learning_rate': 1.0, 'n_estimators': 100}",0.785,0.8197,0.92,0.7188,0.807
